@@ -1,0 +1,49 @@
+origen,destino,linea
+Niquía,Bello,A
+Bello,Madera,A
+Madera,Acevedo,A
+Acevedo,Tricentenario,A
+Tricentenario,Caribe,A
+Caribe,Universidad,A
+Universidad,Hospital,A
+Hospital,Prado,A
+Prado,Parque Berrío,A
+Parque Berrío,San Antonio,A
+San Antonio,Alpujarra,A
+Alpujarra,Exposiciones,A
+Exposiciones,Industriales,A
+Industriales,Poblado,A
+Poblado,Aguacatala,A
+Aguacatala,Ayurá,A
+Ayurá,Envigado,A
+Envigado,Itagüí,A
+Itagüí,Sabaneta,A
+Sabaneta,La Estrella,A
+San Antonio,Cisneros,B
+Cisneros,Suramericana,B
+Suramericana,Estadio,B
+Estadio,Floresta,B
+Floresta,Santa Lucía,B
+Santa Lucía,San Javier,B
+San Antonio,San José,T
+San José,Pabellón del Agua EPM,T
+Pabellón del Agua EPM,Bicentenario,T
+Bicentenario,Buenos Aires,T
+Buenos Aires,Miraflores,T
+Miraflores,Loyola,T
+Loyola,Alejandro Echavarría,T
+Alejandro Echavarría,Oriente,T
+Oriente,Las Torres,H
+Las Torres,Villa Sierra,H
+Miraflores,El Pinal,M
+El Pinal,Trece de Noviembre,M
+San Javier,Juan XXIII,J
+Juan XXIII,Vallejuelos,J
+Vallejuelos,La Aurora,J
+Acevedo,Andalucía,K
+Andalucía,Popular,K
+Popular,Santo Domingo,K
+Santo Domingo,Arví,L
+Acevedo,SENA,P
+SENA,Doce de Octubre,P
+Doce de Octubre,El Progreso,P
